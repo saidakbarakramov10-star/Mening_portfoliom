@@ -1,0 +1,528 @@
+/* ===================================================
+   RESET / ASOS
+   =================================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'TildaSans', Arial, sans-serif;
+  background-color: #f4ecdc;
+  color: #3c0f04;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+/* ===================================================
+   HEADER / NAVIGATSIYA
+   =================================================== */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 990;
+  background-color: #000000;
+}
+
+/* Mobil menyu */
+.mobile-menu {
+  display: none;
+  width: 100%;
+  background-color: #000000;
+}
+
+.mobile-menu__container {
+  min-height: 64px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo__img {
+  max-width: 120px;
+  width: 120px;
+}
+
+.logo__text {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Burger tugmasi */
+.burger {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.burger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  margin: 4px 0;
+  background-color: #ffffff;
+}
+
+/* Desktop navigatsiya */
+.main-nav {
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+}
+
+.main-nav__list {
+  display: flex;
+  gap: 40px;
+}
+
+.main-nav__link {
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: opacity 0.2s ease;
+}
+
+.main-nav__link:hover {
+  opacity: 0.7;
+}
+
+
+/* ===================================================
+   HERO
+   =================================================== */
+.hero {
+  padding-top: 75px;
+  background-color: #f4ecdc;
+  min-height: 78vh;
+}
+
+.hero__container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  min-height: calc(78vh - 75px);
+}
+
+.hero__content {
+  flex: 1 1 40%;
+  text-align: left;
+}
+
+.hero__title {
+  font-family: Georgia, serif;
+  color: #3c0f04;
+  font-weight: 300;
+  font-size: 52px;
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+.hero__title-normal {
+  font-weight: 300;
+}
+
+.hero__descr {
+  font-size: 22px;
+  color: #3c0f04;
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
+
+.hero__image {
+  flex: 1 1 50%;
+}
+
+.hero__cover {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background-image: url('https://static.tildacdn.ink/tila3334-3736-4338-b432-636461393366/5219805207057866564_.jpg');
+  background-position: center top;
+  background-size: cover;
+  border-radius: 1000px 1000px 0 0;
+}
+
+
+/* ===================================================
+   TUGMALAR
+   =================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 32px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out,
+              color 0.2s ease-in-out,
+              transform 0.2s ease-in-out;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn--orange {
+  background-color: #fa8669;
+  color: #ffffff;
+}
+
+.btn--orange:hover {
+  background-color: #e5745a;
+}
+
+.btn--black {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.btn--black:hover {
+  background-color: #333333;
+}
+
+.btn--sm {
+  padding: 8px 16px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+
+/* ===================================================
+   MEN HAQIMDA
+   =================================================== */
+.about {
+  padding: 60px 0;
+  background-color: #f4ecdc;
+}
+
+.about__text {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 20px;
+  line-height: 1.6;
+  text-align: left;
+  color: #3c0f04;
+}
+
+
+/* ===================================================
+   AJRATUVCHI (Yulduzli)
+   =================================================== */
+.divider {
+  padding: 30px 0;
+  background-color: #f4ecdc;
+}
+
+.divider__wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.divider__line {
+  flex: 1;
+  height: 1px;
+  background-color: #d8c9b0;
+}
+
+.divider__icon {
+  width: 48px;
+  height: 48px;
+  background-image: url('https://static.tildacdn.ink/lib/emoji/fluent/star-struck_3d.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+
+/* ===================================================
+   SERTIFIKATLAR
+   =================================================== */
+.certificates {
+  padding: 120px 0;
+  background-color: #f4ecdc;
+}
+
+.certificates__title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 500;
+  color: #3c0f04;
+  margin-bottom: 90px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: transparent;
+}
+
+.card__img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+/* Har bir karta uchun rasm */
+.card__img--html {
+  background-image: url('https://static.tildacdn.ink/tila3034-3730-4836-a332-636639646162/photo_2026-12-10_18-.jpg');
+}
+
+.card__img--css {
+  background-image: url('https://static.tildacdn.ink/tila3535-3962-4334-a266-303264303537/photo_2026-10-11_17-.jpg');
+}
+
+.card__img--bootstrap {
+  background-image: url('https://static.tildacdn.ink/tila3335-3539-4539-a131-316135373766/JR-122-10702-2026110.png');
+}
+
+.card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card__title {
+  font-size: 18px;
+  font-weight: 500;
+  color: #3c0f04;
+  line-height: 1.4;
+  transition: color 0.2s ease;
+}
+
+.card__title:hover {
+  color: #fa8669;
+}
+
+
+/* ===================================================
+   BOG'LANISH
+   =================================================== */
+.contact {
+  padding: 150px 0;
+  background-color: #f4ecdc;
+}
+
+.contact__inner {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact__title {
+  font-size: 28px;
+  font-weight: 500;
+  color: #3c0f04;
+  line-height: 80px;
+  margin-bottom: 20px;
+}
+
+.contact__address {
+  font-size: 16px;
+  color: #3c0f04;
+  opacity: 0.9;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+
+/* ===================================================
+   IJTIMOIY TARMOQLAR
+   =================================================== */
+.social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.social__item a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  transition: transform 0.2s ease;
+}
+
+.social__item a:hover {
+  transform: scale(1.1);
+}
+
+.social--footer svg path {
+  fill: #ffffff;
+}
+
+
+/* ===================================================
+   FOOTER
+   =================================================== */
+.site-footer {
+  background-color: #171717;
+  padding: 0 0 75px 0;
+}
+
+.site-footer__inner {
+  min-height: 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.site-footer__copyright {
+  font-size: 14px;
+  color: #ffffff;
+}
+
+.site-footer__scroll {
+  font-size: 14px;
+  color: #ffffff;
+  transition: opacity 0.2s ease;
+}
+
+.site-footer__scroll:hover {
+  opacity: 0.7;
+}
+
+.site-footer__col--center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+
+/* ===================================================
+   RESPONSIVE (MOBIL)
+   =================================================== */
+@media screen and (max-width: 960px) {
+  /* Mobil menyu ko'rinadi */
+  .mobile-menu {
+    display: block;
+  }
+
+  /* Desktop navigatsiya yashiriladi */
+  .main-nav {
+    display: none;
+  }
+
+  .logo__img {
+    max-width: 80px;
+    width: 80px;
+  }
+
+  /* Hero */
+  .hero__container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero__content {
+    text-align: center;
+  }
+
+  .hero__title {
+    font-size: 36px;
+  }
+
+  .hero__descr {
+    font-size: 18px;
+  }
+
+  /* Sertifikatlar */
+  .certificates {
+    padding: 60px 0;
+  }
+
+  .certificates__title {
+    font-size: 24px;
+    margin-bottom: 60px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  /* Bog'lanish */
+  .contact {
+    padding: 80px 0;
+  }
+
+  .contact__title {
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  /* Footer */
+  .site-footer__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .hero__title {
+    font-size: 28px;
+  }
+
+  .about__text {
+    font-size: 16px;
+  }
+}
